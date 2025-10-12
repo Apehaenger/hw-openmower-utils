@@ -59,20 +59,66 @@
         }
       ],
       "drc_exclusions": [
-        "courtyards_overlap|149283575|81450001|5c95e1df-735e-449e-b462-7bd2d5a3b680|6ec3e4d6-40b4-4ec1-b41f-2f1673f25c3b",
-        "courtyards_overlap|159396133|75251895|9911bc22-5543-4625-b40b-bf37423d6a9d|c469bd8e-ec49-4997-8aa3-af444085cb47",
-        "courtyards_overlap|159399372|71732076|4cf8f1fa-e11e-4376-ab92-f9af604e091f|55d78be8-9f27-4d93-b5fe-17c7fc1e3514",
-        "courtyards_overlap|164709605|68752370|4cf8f1fa-e11e-4376-ab92-f9af604e091f|a21b3f0c-96af-4872-8ead-39ad4bc0833b",
-        "courtyards_overlap|164709605|75252370|568e53f4-d8ce-41a7-bd9c-2f93d2f86217|c469bd8e-ec49-4997-8aa3-af444085cb47",
-        "courtyards_overlap|168538783|81458707|13ad60c8-dbc3-4f39-92c2-cc32c718ca75|3c66f72b-14ed-43a4-a619-22843e7c064b",
-        "courtyards_overlap|170297437|87138740|13ad60c8-dbc3-4f39-92c2-cc32c718ca75|758778c6-3609-453c-b4ad-d6dbf2577491",
-        "courtyards_overlap|176797437|87138740|ab7a24b4-d4c3-435c-82ba-8ac7bb0b3c35|b00044ae-28ae-465e-a270-0bf396baff5d",
-        "courtyards_overlap|176799911|81845753|6951b537-09eb-4afb-be41-cf4688447e2c|ab7a24b4-d4c3-435c-82ba-8ac7bb0b3c35",
-        "silk_edge_clearance|112550000|105600000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|ac311db1-ece3-4a14-a696-6388f27c98d4",
-        "silk_edge_clearance|112550000|64930000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|f85b6eba-b54d-46c8-a07c-87f5efbc35d6",
-        "silk_edge_clearance|114052000|118248000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|5e21fbb1-25c2-40f8-9f6d-6261cd13f4bd",
-        "silk_edge_clearance|178590000|118200000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|bd380798-7abc-4c68-910e-ead6ff79d177",
-        "silk_edge_clearance|178590000|118270000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|be13f398-dbaa-4e81-a65d-f933b99112e0"
+        [
+          "courtyards_overlap|149597105|81455000|5c95e1df-735e-449e-b462-7bd2d5a3b680|6ec3e4d6-40b4-4ec1-b41f-2f1673f25c3b",
+          ""
+        ],
+        [
+          "courtyards_overlap|157349184|75256658|9911bc22-5543-4625-b40b-bf37423d6a9d|c469bd8e-ec49-4997-8aa3-af444085cb47",
+          ""
+        ],
+        [
+          "courtyards_overlap|157352483|71727128|4cf8f1fa-e11e-4376-ab92-f9af604e091f|55d78be8-9f27-4d93-b5fe-17c7fc1e3514",
+          ""
+        ],
+        [
+          "courtyards_overlap|162656370|68757118|4cf8f1fa-e11e-4376-ab92-f9af604e091f|a21b3f0c-96af-4872-8ead-39ad4bc0833b",
+          ""
+        ],
+        [
+          "courtyards_overlap|162656370|75257118|568e53f4-d8ce-41a7-bd9c-2f93d2f86217|c469bd8e-ec49-4997-8aa3-af444085cb47",
+          ""
+        ],
+        [
+          "courtyards_overlap|168239210|89363695|13ad60c8-dbc3-4f39-92c2-cc32c718ca75|3c66f72b-14ed-43a4-a619-22843e7c064b",
+          ""
+        ],
+        [
+          "courtyards_overlap|169992446|95035748|13ad60c8-dbc3-4f39-92c2-cc32c718ca75|758778c6-3609-453c-b4ad-d6dbf2577491",
+          ""
+        ],
+        [
+          "courtyards_overlap|171383489|75022323|c3dded5f-428a-4692-9e8c-d55e39eb48c2|fa90a9be-2882-46bd-8c72-455ee5e6f433",
+          ""
+        ],
+        [
+          "courtyards_overlap|176492446|95035748|ab7a24b4-d4c3-435c-82ba-8ac7bb0b3c35|b00044ae-28ae-465e-a270-0bf396baff5d",
+          ""
+        ],
+        [
+          "courtyards_overlap|176494969|89748611|6951b537-09eb-4afb-be41-cf4688447e2c|ab7a24b4-d4c3-435c-82ba-8ac7bb0b3c35",
+          ""
+        ],
+        [
+          "silk_edge_clearance|112550000|105600000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|ac311db1-ece3-4a14-a696-6388f27c98d4",
+          ""
+        ],
+        [
+          "silk_edge_clearance|112550000|64930000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|f85b6eba-b54d-46c8-a07c-87f5efbc35d6",
+          ""
+        ],
+        [
+          "silk_edge_clearance|114052000|118248000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|5e21fbb1-25c2-40f8-9f6d-6261cd13f4bd",
+          ""
+        ],
+        [
+          "silk_edge_clearance|178590000|118200000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|bd380798-7abc-4c68-910e-ead6ff79d177",
+          ""
+        ],
+        [
+          "silk_edge_clearance|178590000|118270000|5d7a9d60-d8aa-4e6e-acc8-729c65f2024d|be13f398-dbaa-4e81-a65d-f933b99112e0",
+          ""
+        ]
       ],
       "meta": {
         "version": 2
@@ -84,16 +130,20 @@
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
+        "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
         "drill_out_of_range": "error",
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
         "hole_near_hole": "error",
+        "hole_to_hole": "error",
+        "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
@@ -103,9 +153,11 @@
         "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
@@ -117,10 +169,13 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
+        "text_on_edge_cuts": "error",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
+        "track_angle": "error",
         "track_dangling": "warning",
+        "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
         "unconnected_items": "error",
@@ -133,6 +188,7 @@
         "min_clearance": 0.0,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.025,
+        "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
@@ -150,10 +206,11 @@
       },
       "teardrop_options": [
         {
-          "td_onpadsmd": true,
+          "td_onpthpad": true,
           "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
           "td_ontrackend": false,
-          "td_onviapad": true
+          "td_onvia": true
         }
       ],
       "teardrop_parameters": [
@@ -241,6 +298,7 @@
       "mfg": "",
       "mpn": ""
     },
+    "layer_pairs": [],
     "layer_presets": [],
     "viewports": []
   },
@@ -435,10 +493,15 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
+      "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -451,9 +514,14 @@
       "pin_not_driven": "error",
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
       "similar_labels": "warning",
+      "similar_power": "warning",
       "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
       "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -465,7 +533,7 @@
   },
   "meta": {
     "filename": "hw-openmower-utils-v1-arduino-uno-um9x.kicad_pro",
-    "version": 1
+    "version": 3
   },
   "net_settings": {
     "classes": [
@@ -480,6 +548,7 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "via_diameter": 0.48,
@@ -497,6 +566,7 @@
         "microvia_drill": 0.1,
         "name": "20 mil",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.508,
         "via_diameter": 0.48,
@@ -514,6 +584,7 @@
         "microvia_drill": 0.1,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "via_diameter": 0.48,
@@ -531,6 +602,7 @@
         "microvia_drill": 0.1,
         "name": "Thin",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1525,
         "via_diameter": 0.48,
@@ -539,7 +611,7 @@
       }
     ],
     "meta": {
-      "version": 3
+      "version": 4
     },
     "net_colors": null,
     "netclass_assignments": null,
@@ -582,6 +654,7 @@
   },
   "schematic": {
     "annotate_start_num": 0,
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -635,6 +708,7 @@
       ],
       "filter_string": "",
       "group_symbols": true,
+      "include_excluded_from_bom": false,
       "name": "Grouped By Value",
       "sort_asc": true,
       "sort_field": "Reference"
@@ -669,6 +743,7 @@
     "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
+    "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
     "spice_model_current_sheet_as_root": true,
