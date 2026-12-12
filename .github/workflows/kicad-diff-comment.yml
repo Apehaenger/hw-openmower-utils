@@ -1,0 +1,21 @@
+name: Post KiCad diff
+
+on:
+  workflow_run:
+    workflows:
+      - KiCad diff - Arduino UM9x
+      - KiCad diff - SATA breakout
+      - KiCad diff - J20 LSM6DSx
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: xtech/kicad-diff-action/comment@5dd6f02dacebcc16a2ae77be12b168d2cec3cba8

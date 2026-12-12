@@ -1,0 +1,21 @@
+name: KiCad diff - SATA breakout
+
+on:
+  pull_request:
+    paths:
+      - 'hw-openmower-utils-satabob/**'
+
+permissions:
+  contents: read
+
+jobs:
+  diff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: xtech/kicad-diff-action@5dd6f02dacebcc16a2ae77be12b168d2cec3cba8
+        with:
+          board: hw-openmower-utils-satabob/hw-openmower-utils-satabob
